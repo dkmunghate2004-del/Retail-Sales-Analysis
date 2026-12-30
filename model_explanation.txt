@@ -1,0 +1,8 @@
+MODEL RESULTS IN SIMPLE WORDS
+Chosen model: Ridge Regression (trained on 224 days, tested on 57 later days).
+MAE: a prediction misses the real daily sales by about GBP 11,332 on average, which is 23% of an average test day (GBP 49,764).
+RMSE: GBP 16,032. It gives big misses more weight than MAE does.
+R2: 0.24. 1.0 is perfect; 0 is no better than always guessing the test average; below 0 is worse than that.
+Compared with the simple rule 'same as the last same weekday', the model's average error is 18% lower.
+The test period averages GBP 49,764 a day against GBP 27,432 in training, because it contains the pre-Christmas rush. With only about one year of data, the model has never seen that season before.
+Use the result as a rough guide, not as an exact forecast.

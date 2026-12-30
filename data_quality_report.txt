@@ -1,0 +1,43 @@
+RAW DATA OVERVIEW
+Rows: 541909   Columns: 8
+
+Data types:
+InvoiceNo              object
+StockCode              object
+Description            object
+Quantity                int64
+InvoiceDate    datetime64[ns]
+UnitPrice             float64
+CustomerID            float64
+Country                object
+
+First five records:
+InvoiceNo StockCode                          Description  Quantity         InvoiceDate  UnitPrice  CustomerID         Country
+   536365    85123A   WHITE HANGING HEART T-LIGHT HOLDER         6 2010-12-01 08:26:00       2.55     17850.0  United Kingdom
+   536365     71053                  WHITE METAL LANTERN         6 2010-12-01 08:26:00       3.39     17850.0  United Kingdom
+   536365    84406B       CREAM CUPID HEARTS COAT HANGER         8 2010-12-01 08:26:00       2.75     17850.0  United Kingdom
+   536365    84029G  KNITTED UNION FLAG HOT WATER BOTTLE         6 2010-12-01 08:26:00       3.39     17850.0  United Kingdom
+   536365    84029E       RED WOOLLY HOTTIE WHITE HEART.         6 2010-12-01 08:26:00       3.39     17850.0  United Kingdom
+
+Missing values per column:
+InvoiceNo           0
+StockCode           0
+Description      1454
+Quantity            0
+InvoiceDate         0
+UnitPrice           0
+CustomerID     135080
+Country             0
+
+Duplicate rows: 5268
+
+CLEANING STEPS
+Raw rows                                                       541909
+Exact duplicate rows removed                                     5268
+Missing descriptions handled                                     1454
+Missing CustomerID set to 0 (unknown)                          135037
+Non-product rows removed (postage, fees, manual entries)         2989
+Cancellation rows set aside                                      8668
+Rows with non-positive quantity/price removed                    2480
+Sales removed because they were later cancelled                  2726
+Clean sales rows                                               519778

@@ -1,0 +1,161 @@
+SALES ANALYSIS SUMMARY
+
+First sale                                2010-12-01
+Last sale                                 2011-12-09
+Total sales (GBP)                         9860847.14
+Unpaired returns (GBP)                    89927.43
+Sales net of unpaired returns (GBP)       9770919.71
+Orders                                    19651
+Average order value (GBP)                 501.8
+Median order value (GBP)                  301.2
+Average sales line value (GBP)            18.97
+Average sales per trading day (GBP)       32330.65
+Units sold                                5337916
+Products                                  3786
+Identified customers                      4324
+Repeat customers (%)                      65.3
+Revenue share of repeat customers (%)     93.5
+Revenue share of top 20% customers (%)    73.8
+Sales with unknown customer (%)           15.3
+United Kingdom share of sales (%)         84.8
+
+Profit: not analysed. The dataset has no cost or profit column,
+so products are ranked by revenue and units sold.
+Categories are derived from product descriptions (keyword rules).
+The data ends on 9 December 2011, so December 2011 is incomplete.
+
+COUNTRY SALES
+                    Revenue
+Country                    
+United Kingdom 8,359,233.48
+Netherlands      283,479.54
+EIRE             261,649.81
+Germany          203,961.43
+France           182,834.59
+Australia        137,124.05
+Switzerland       52,717.45
+Spain             52,029.97
+Japan             37,314.37
+Belgium           36,813.69
+
+TOP PRODUCTS BY UNITS
+                                  Description  Units   Revenue
+StockCode                                                     
+22197                    SMALL POPCORN HOLDER  56676 51,171.77
+84077       WORLD WAR 2 GLIDERS ASSTD DESIGNS  54807 13,772.25
+85099B                JUMBO BAG RED RETROSPOT  47490 92,601.23
+84879           ASSORTED COLOUR BIRD ORNAMENT  36333 58,878.61
+21212         PACK OF 72 RETROSPOT CAKE CASES  36300 21,193.65
+85123A     WHITE HANGING HEART T-LIGHT HOLDER  35409 99,941.43
+23084                      RABBIT NIGHT LIGHT  30709 66,807.63
+22492                  MINI PAINT SET VINTAGE  26489 16,844.22
+22616               PACK OF 12 LONDON TISSUES  26107  7,971.30
+21977      PACK OF 60 PINK PAISLEY CAKE CASES  24748 12,186.72
+22178         VICTORIAN GLASS HANGING T-LIGHT  24131 32,958.42
+15036               ASSORTED COLOURS SILK FAN  23802 18,549.92
+17003                      BROCADE RING PURSE  23020  6,025.95
+21915                   RED  HARMONICA IN BOX  21855 26,234.08
+22386                 JUMBO BAG PINK POLKADOT  21008 41,615.71
+
+CATEGORY PERFORMANCE
+                             Revenue    Units  Products  SharePercent
+Category                                                             
+Bags & Storage          2,329,470.66  1094047       463         23.62
+Home Decor              1,960,797.56   798413       511         19.88
+Kitchen & Dining        1,811,006.40   809669       546         18.37
+Other                   1,228,547.30   817545       923         12.46
+Lighting & Candles        743,863.19   411041       279          7.54
+Stationery & Craft        644,901.13   717176       385          6.54
+Christmas & Seasonal      519,168.63   341503       222          5.26
+Toys & Games              247,757.62   142258        65          2.51
+Jewellery & Accessories   204,276.52   146075       334          2.07
+Garden & Outdoor          171,058.13    60189        84          1.73
+
+WEEKDAY SALES
+               Revenue
+Monday    1,663,557.31
+Tuesday   1,970,905.21
+Wednesday 1,764,708.98
+Thursday  2,100,051.32
+Friday    1,570,798.06
+Sunday      790,826.26
+
+HOURLY SALES
+          Revenue
+Hour             
+6            4.25
+7       30,469.21
+8      277,503.21
+9      776,909.03
+10   1,303,661.72
+11   1,179,181.12
+12   1,372,944.41
+13   1,209,703.29
+14   1,106,691.23
+15   1,264,691.83
+16     702,188.33
+17     433,223.59
+18     138,148.44
+19      46,740.90
+20      18,786.58
+
+YEARLY SALES
+          Revenue  Orders  TradingDays
+Year                                  
+2010   766,952.80    1542           20
+2011 9,093,894.34   18109          285
+
+TOP PRODUCTS BY REVENUE
+                                  Description  Units    Revenue
+StockCode                                                      
+22423                REGENCY CAKESTAND 3 TIER  13509 170,267.64
+85123A     WHITE HANGING HEART T-LIGHT HOLDER  35409  99,941.43
+47566                           PARTY BUNTING  18091  98,614.83
+85099B                JUMBO BAG RED RETROSPOT  47490  92,601.23
+23084                      RABBIT NIGHT LIGHT  30709  66,807.63
+22086          PAPER CHAIN KIT 50'S CHRISTMAS  18922  63,834.94
+84879           ASSORTED COLOUR BIRD ORNAMENT  36333  58,878.61
+79321                           CHILLI LIGHTS  10225  53,761.61
+22197                    SMALL POPCORN HOLDER  56676  51,171.77
+22502              PICNIC BASKET WICKER SMALL   1869  51,064.17
+23298                          SPOTTY BUNTING   8460  43,118.48
+22386                 JUMBO BAG PINK POLKADOT  21008  41,615.71
+23203               JUMBO BAG DOILEY PATTERNS  20144  41,413.86
+21137                BLACK RECORD COVER FRAME  11639  40,588.38
+22720        SET OF 3 CAKE TINS PANTRY DESIGN   7458  37,985.14
+
+MONTHLY SALES
+             Revenue   Units  Orders  TradingDays  RevenuePerTradingDay
+Month                                                                  
+2010-12   766,952.80  354177    1542           20             38,347.64
+2011-01   565,181.73  301063    1073           24             23,549.24
+2011-02   504,936.98  281751    1089           24             21,039.04
+2011-03   682,511.69  372943    1431           27             25,278.21
+2011-04   509,555.73  305604    1226           21             24,264.56
+2011-05   732,730.63  391010    1652           25             29,309.23
+2011-06   728,769.18  381857    1511           26             28,029.58
+2011-07   682,657.27  396188    1445           26             26,256.05
+2011-08   715,320.10  416292    1336           26             27,512.31
+2011-09 1,017,653.23  564904    1808           26             39,140.51
+2011-10 1,070,193.91  601327    1987           26             41,161.30
+2011-11 1,439,253.58  739686    2740           26             55,355.91
+2011-12   445,130.31  231114     811            8             55,641.29
+
+TOP CUSTOMERS
+            Orders    Revenue  DaysSinceLastPurchase
+CustomerID                                          
+14646           72 278,778.02                      1
+18102           60 259,657.30                      0
+17450           45 189,607.53                      7
+14911          195 129,654.58                      0
+12415           19 123,806.88                     23
+14156           54 113,866.28                      9
+17511           30  88,556.38                      2
+16684           28  65,920.12                      3
+13694           50  63,555.30                      3
+16029           59  60,369.93                     38
+15311           90  59,857.16                      0
+13089           96  58,308.68                      2
+15061           48  54,391.94                      3
+17949           40  54,050.94                      0
+14096           17  53,258.43                      3
